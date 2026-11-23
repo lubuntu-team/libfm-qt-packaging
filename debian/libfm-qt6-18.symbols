@@ -7,6 +7,7 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZN2Fm10DirListJob10filesFoundERNS_12FileInfoListE@Base 0.16.0
  _ZN2Fm10DirListJob11qt_metacallEN11QMetaObject4CallEiPPv@Base 0.16.0
  _ZN2Fm10DirListJob11qt_metacastEPKc@Base 0.16.0
+ _ZN2Fm10DirListJob14setIncrementalEb@Base 2.5.0
  _ZN2Fm10DirListJob16staticMetaObjectE@Base 0.16.0
  _ZN2Fm10DirListJob4execEv@Base 0.16.0
  _ZN2Fm10DirListJobC1ERKNS_8FilePathENS0_5FlagsE@Base 0.16.0
@@ -197,11 +198,11 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZN2Fm10renameFileESt10shared_ptrIKNS_8FileInfoEEP7QWidget@Base 0.16.0
  _ZN2Fm11AppMenuView11qt_metacallEN11QMetaObject4CallEiPPv@Base 0.16.0
  _ZN2Fm11AppMenuView11qt_metacastEPKc@Base 0.16.0
- _ZN2Fm11AppMenuView12addMenuItemsEP13QStandardItemP13_MenuCacheDir@Base 0.16.0
+ _ZN2Fm11AppMenuView12addMenuItemsEP13QStandardItemP16_DesktopMenuItem@Base 2.5.0
+ _ZN2Fm11AppMenuView14onMenuReloadedEv@Base 2.5.0
  _ZN2Fm11AppMenuView15restoreExpandedERK4QSetI10QByteArrayERK11QModelIndex@Base 1.3.0
  _ZN2Fm11AppMenuView16selectionChangedERK14QItemSelectionS3_@Base 0.16.0
  _ZN2Fm11AppMenuView16staticMetaObjectE@Base 0.16.0
- _ZN2Fm11AppMenuView17onMenuCacheReloadEP10_MenuCache@Base 0.16.0
  _ZN2Fm11AppMenuViewC1EP7QWidget@Base 0.16.0
  _ZN2Fm11AppMenuViewC2EP7QWidget@Base 0.16.0
  _ZN2Fm11AppMenuViewD0Ev@Base 0.16.0
@@ -916,6 +917,7 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZN2Fm6Folder11qt_metacastEPKc@Base 0.16.0
  _ZN2Fm6Folder11queueReloadEv@Base 0.16.0
  _ZN2Fm6Folder11queueUpdateEv@Base 0.16.0
+ _ZN2Fm6Folder11stopLoadingEv@Base 2.5.0
  _ZN2Fm6Folder12filesChangedERSt6vectorISt4pairISt10shared_ptrIKNS_8FileInfoEES6_ESaIS7_EE@Base 0.16.0
  _ZN2Fm6Folder12filesRemovedERNS_12FileInfoListE@Base 0.16.0
  _ZN2Fm6Folder12onDirChangedE17GFileMonitorEvent@Base 0.16.0
@@ -928,6 +930,7 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZN2Fm6Folder14contentChangedEv@Base 0.16.0
  _ZN2Fm6Folder14eventFileAddedERKNS_8FilePathE@Base 0.16.0
  _ZN2Fm6Folder14onMountRemovedERKNS_5MountE@Base 0.16.0
+ _ZN2Fm6Folder14setIncrementalEb@Base 2.5.0
  _ZN2Fm6Folder16eventFileChangedERKNS_8FilePathE@Base 0.16.0
  _ZN2Fm6Folder16eventFileDeletedERKNS_8FilePathE@Base 0.16.0
  _ZN2Fm6Folder16staticMetaObjectE@Base 0.16.0
@@ -935,6 +938,7 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZN2Fm6Folder17onDirListFinishedEv@Base 0.16.0
  _ZN2Fm6Folder18onFileChangeEventsEP13_GFileMonitorP6_GFileS4_17GFileMonitorEvent@Base 0.16.0
  _ZN2Fm6Folder18onFileInfoFinishedEv@Base 0.16.0
+ _ZN2Fm6Folder19onDirListFilesFoundERNS_12FileInfoListE@Base 2.5.0
  _ZN2Fm6Folder19queryFilesystemInfoEv@Base 0.16.0
  _ZN2Fm6Folder21processPendingChangesEv@Base 0.16.0
  _ZN2Fm6Folder24onFileSystemInfoFinishedEv@Base 0.16.0
@@ -945,7 +949,7 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZN2Fm6Folder7changedEv@Base 0.16.0
  _ZN2Fm6Folder7removedEv@Base 0.16.0
  _ZN2Fm6Folder7unmountEv@Base 0.16.0
- _ZN2Fm6Folder8fromPathERKNS_8FilePathE@Base 0.16.0
+ _ZN2Fm6Folder8fromPathERKNS_8FilePathEb@Base 2.5.0
  _ZN2Fm6FolderC1ERKNS_8FilePathE@Base 0.16.0
  _ZN2Fm6FolderC1Ev@Base 0.16.0
  _ZN2Fm6FolderC2ERKNS_8FilePathE@Base 0.16.0
@@ -1280,6 +1284,7 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  _ZNK2Fm16FileDialogHelper22selectedMimeTypeFilterEv@Base 0.16.0
  _ZNK2Fm16FileDialogHelper25defaultNameFilterDisablesEv@Base 0.16.0
  _ZNK2Fm16FileDialogHelper9directoryEv@Base 0.16.0
+ _ZNK2Fm16FileDialogHelper9styleHintEN21QPlatformDialogHelper9StyleHintE@Base 2.5.0
  _ZNK2Fm16FileOperationJob10metaObjectEv@Base 0.16.0
  _ZNK2Fm16FileOperationJob11currentFileEv@Base 0.16.0
  (arch=!armel !armhf !hppa !i386 !mipsel !powerpc !sh4)_ZNK2Fm16FileOperationJob11totalAmountERmS1_@Base 1.1.0
@@ -1652,6 +1657,24 @@ libfm-qt6.so.18 libfm-qt6-18 #MINVER#
  (optional=templinst)_ZZN9QMetaType23registerMutableViewImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Base 2.0.2
  _ZZNSt19_Sp_make_shared_tag5_S_tiEvE5__tag@Base 0.16.0
  createFileDialogHelper@Base 0.16.0
+ desktop_menu_add_reload_notify@Base 2.5.0
+ desktop_menu_dir_list_children@Base 2.5.0
+ desktop_menu_dup_root_dir@Base 2.5.0
+ desktop_menu_find_child_by_name@Base 2.5.0
+ desktop_menu_find_item_by_id@Base 2.5.0
+ desktop_menu_item_from_path@Base 2.5.0
+ desktop_menu_item_get_file_path@Base 2.5.0
+ desktop_menu_item_get_icon@Base 2.5.0
+ desktop_menu_item_get_id@Base 2.5.0
+ desktop_menu_item_get_is_visible@Base 2.5.0
+ desktop_menu_item_get_item_type@Base 2.5.0
+ desktop_menu_item_get_name@Base 2.5.0
+ desktop_menu_item_ref@Base 2.5.0
+ desktop_menu_item_unref@Base 2.5.0
+ desktop_menu_lookup@Base 2.5.0
+ desktop_menu_ref@Base 2.5.0
+ desktop_menu_remove_reload_notify@Base 2.5.0
+ desktop_menu_unref@Base 2.5.0
  fm_config@Base 0.16.0
  (c++)"non-virtual thunk to Fm::AppChooserComboBox::~AppChooserComboBox()@Base" 0.16.0
  (c++)"non-virtual thunk to Fm::AppChooserDialog::~AppChooserDialog()@Base" 0.16.0

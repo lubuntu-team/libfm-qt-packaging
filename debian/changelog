@@ -7,6 +7,7 @@ libfm-qt (2.5.0-0ubuntu1) tenacious; urgency=medium
 
   [ Aaron Rainbolt ]
   * Bump soname.
+  * Update symbols.
 
  -- Simon Quigley <tsimonq2@debian.org>  Wed, 04 Nov 2026 21:46:26 -0600
 
